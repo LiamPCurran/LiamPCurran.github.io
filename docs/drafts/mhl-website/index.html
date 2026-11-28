@@ -1,0 +1,251 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>DRAFT · Melanated Health Logistics: website concept</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{--cream:#F8F3EA;--sand:#EFE5D3;--gold:#B08A43;--gold-d:#8C6A2C;--char:#2B2B2B;--gray:#5E5E5E;--line:#E2D6C0;--white:#FFFDF9}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;font-family:Inter,system-ui,sans-serif;color:var(--char);background:var(--cream);line-height:1.6;font-size:16px}
+h1,h2,h3{font-family:"Cormorant Garamond",Georgia,serif;font-weight:600;line-height:1.15;margin:0 0 .5em}
+h1{font-size:clamp(2.2rem,5vw,3.6rem)}h2{font-size:clamp(1.8rem,3.6vw,2.6rem)}h3{font-size:1.35rem}
+a{color:var(--gold-d)}
+.wrap{max-width:1140px;margin:0 auto;padding:0 20px}
+.draft{background:var(--char);color:#F3E9D6;font-size:.85rem;text-align:center;padding:8px 16px}
+.draft b{color:#E4C27E}
+header{background:var(--white);border-bottom:1px solid var(--line);position:sticky;top:0;z-index:10}
+.nav{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:12px 20px;max-width:1140px;margin:0 auto}
+.logo{display:flex;align-items:center;gap:10px;text-decoration:none;color:var(--char)}
+.mark{width:44px;height:44px;border-radius:50%;border:2px solid var(--gold);display:grid;place-items:center;font-family:"Cormorant Garamond",serif;font-weight:700;color:var(--gold-d);font-size:1.05rem}
+.logo span{font-family:"Cormorant Garamond",serif;font-weight:700;font-size:1.15rem;line-height:1.1}
+.logo small{display:block;font-family:Inter;font-weight:500;font-size:.68rem;letter-spacing:.12em;color:var(--gray);text-transform:uppercase}
+nav ul{display:flex;gap:18px;list-style:none;margin:0;padding:0;font-size:.88rem;white-space:nowrap}
+header .btn{white-space:nowrap}
+.hero .wrap.trustwrap{display:block}
+.short{display:none}
+nav a{color:var(--char);text-decoration:none}nav a:hover{color:var(--gold-d)}
+.btn{display:inline-block;background:var(--gold);color:#fff;text-decoration:none;padding:12px 22px;border-radius:4px;font-weight:600;font-size:.95rem;border:2px solid var(--gold)}
+.btn:hover{background:var(--gold-d);border-color:var(--gold-d)}
+.btn.ghost{background:transparent;color:var(--char);border-color:var(--char)}
+.hero{background:linear-gradient(120deg,var(--cream) 55%,var(--sand));padding:72px 0 64px;border-bottom:1px solid var(--line)}
+.hero .wrap{display:grid;grid-template-columns:1.2fr .8fr;gap:48px;align-items:center}
+.eyebrow{color:var(--gold-d);text-transform:uppercase;letter-spacing:.14em;font-size:.78rem;font-weight:600;margin-bottom:12px}
+.lead{font-size:1.12rem;color:var(--gray);max-width:36em}
+.ctas{display:flex;gap:12px;flex-wrap:wrap;margin-top:24px}
+.imgph{aspect-ratio:4/5;border-radius:6px;background:linear-gradient(160deg,#E9DCC3,#D7C3A0);display:grid;place-items:center;text-align:center;color:#6d5a37;font-size:.85rem;padding:20px;border:1px solid var(--line)}
+.trust{display:grid;grid-template-columns:repeat(4,1fr);gap:1px;background:var(--line);border:1px solid var(--line);margin-top:40px}
+.trust div{background:var(--white);padding:16px;font-size:.9rem}.trust b{display:block;font-family:"Cormorant Garamond",serif;font-size:1.2rem}
+section{padding:72px 0;border-bottom:1px solid var(--line)}
+section.alt{background:var(--white)}
+.pagetag{font-size:.72rem;letter-spacing:.12em;text-transform:uppercase;color:var(--gray);border:1px solid var(--line);display:inline-block;padding:3px 8px;border-radius:20px;margin-bottom:14px;background:var(--cream)}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:18px;margin-top:28px}
+.card{background:var(--white);border:1px solid var(--line);border-top:3px solid var(--gold);border-radius:4px;padding:22px}
+section.alt .card{background:var(--cream)}
+.card p{color:var(--gray);font-size:.93rem;margin:.3em 0 0}
+.card ul{margin:.6em 0 0;padding-left:1.1em;color:var(--gray);font-size:.9rem}
+.badge{display:inline-block;font-size:.7rem;font-weight:600;padding:2px 8px;border-radius:20px;margin-bottom:8px}
+.b-ok{background:#E6EFE3;color:#35562D}.b-pend{background:#F6E7C9;color:#7A5A16}.b-tbc{background:#ECECEC;color:#555}
+.legend{display:flex;gap:14px;flex-wrap:wrap;font-size:.85rem;color:var(--gray);margin-top:10px}
+.leaders{display:grid;grid-template-columns:1fr 1fr;gap:24px;margin-top:28px}
+.leader{display:grid;grid-template-columns:120px 1fr;gap:20px;background:var(--cream);border:1px solid var(--line);padding:22px;border-radius:4px}
+.leader .imgph{aspect-ratio:1;font-size:.72rem}
+.leader .role{color:var(--gold-d);font-weight:600;font-size:.88rem;margin-bottom:6px}
+.leader p{font-size:.9rem;color:var(--gray);margin:0}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:start}
+.formbox{background:var(--white);border:1px solid var(--line);padding:26px;border-radius:4px}
+.formbox .row{display:flex;gap:10px;flex-wrap:wrap;margin-top:14px}
+.formbox .opt{border:1px solid var(--line);background:var(--cream);padding:10px 14px;border-radius:4px;font-size:.9rem;text-decoration:none;color:var(--char)}
+.note{font-size:.82rem;color:var(--gray);border-left:3px solid var(--gold);padding:6px 12px;background:var(--cream);margin-top:16px}
+.pay{display:flex;flex-wrap:wrap;gap:8px;margin:14px 0}
+.pay span{background:var(--white);border:1px solid var(--line);padding:6px 12px;border-radius:20px;font-size:.85rem}
+.callout{background:var(--char);color:#F3E9D6;padding:28px;border-radius:4px;margin-top:28px;display:flex;justify-content:space-between;align-items:center;gap:20px;flex-wrap:wrap}
+.callout h3{color:#fff;margin:0}
+footer{background:var(--char);color:#CFC6B5;padding:48px 0 28px;font-size:.9rem}
+footer .cols{display:grid;grid-template-columns:2fr 1fr 1fr;gap:32px}
+footer h4{color:#E4C27E;font-family:"Cormorant Garamond",serif;font-size:1.2rem;margin:0 0 10px}
+footer a{color:#E8DFCC;text-decoration:none}footer ul{list-style:none;padding:0;margin:0}footer li{margin:4px 0}
+.fine{border-top:1px solid #444;margin-top:28px;padding-top:16px;font-size:.78rem;color:#9C9483}
+.menu-btn{display:none}
+@media(max-width:900px){
+ nav ul{display:none}.menu-btn{display:inline-block;padding:8px 12px;font-size:.85rem}
+ .hero .wrap,.two,.leaders{grid-template-columns:1fr}.hero .imgph{display:none}
+ .trust{grid-template-columns:1fr 1fr}footer .cols{grid-template-columns:1fr}
+ .leader{grid-template-columns:84px 1fr}
+ .logo small{display:none}.logo span{font-size:1rem}
+ header .btn{padding:10px 14px;font-size:.85rem}.long{display:none}.short{display:inline}
+}
+@media(max-width:1060px) and (min-width:901px){nav ul{gap:12px;font-size:.82rem}}
+</style>
+</head>
+<body>
+<div class="draft"><b>DRAFT CONCEPT</b> prepared by Liam Curran for Melanated Health Logistics from your Upwork brief. Not the official website. All wording, services and credentials are placeholders pending your approval. The final site will be built in your Google Sites.</div>
+
+<header>
+ <div class="nav">
+  <a class="logo" href="#home"><div class="mark">MHL</div><span>Melanated Health Logistics<small>Healthcare · Education · Logistics</small></span></a>
+  <nav><ul>
+   <li><a href="#about">About</a></li><li><a href="#services">Services</a></li><li><a href="#education">Education &amp; Wellness</a></li>
+   <li><a href="#credentials">Credentials</a></li><li><a href="#partners">Partnerships</a></li><li><a href="#events">Events</a></li>
+  </ul></nav>
+  <a class="btn" href="#contact"><span class="long">Request an Appointment</span><span class="short">Book</span></a>
+ </div>
+</header>
+
+<!-- PAGE 1: HOME -->
+<div class="hero" id="home">
+ <div class="wrap">
+  <div>
+   <div class="pagetag">Page 1 · Home</div>
+   <div class="eyebrow">Charlotte, North Carolina</div>
+   <h1>Mobile healthcare, specimen collection and clinical education you can trust.</h1>
+   <p class="lead">Melanated Health Logistics brings phlebotomy, drug-testing collections, medical courier services and community health education to patients, employers and healthcare partners across North Carolina.</p>
+   <div class="ctas"><a class="btn" href="#contact">Request an Appointment</a><a class="btn ghost" href="#partners">Partner With Us</a></div>
+  </div>
+  <div class="imgph">Professional healthcare photo<br>(mobile phlebotomist with patient at home)</div>
+ </div>
+ <div class="wrap trustwrap">
+  <div class="trust">
+   <div><b>Mobile &amp; on-site</b>We come to homes, workplaces and facilities</div>
+   <div><b>Chain of custody</b>DOT and non-DOT collections handled correctly</div>
+   <div><b>Clinical leadership</b>Led by a Certified Nurse-Midwife and APRN</div>
+   <div><b>B2B &amp; government</b>Contract-ready for agencies and employers</div>
+  </div>
+ </div>
+</div>
+
+<!-- PAGE 2: ABOUT & LEADERSHIP -->
+<section class="alt" id="about">
+ <div class="wrap">
+  <div class="pagetag">Page 2 · About Us &amp; Executive Leadership</div>
+  <h2>About Melanated Health Logistics</h2>
+  <p class="lead">A multidisciplinary healthcare, clinical education, wellness, specimen collection and medical logistics company, built to make quality care and reliable healthcare logistics easier to reach for families, employers and our community. <em>[Mission statement to be supplied.]</em></p>
+  <div class="leaders">
+   <div class="leader"><div class="imgph">Approved photo</div><div><h3>Jacqueline D. Boyd</h3><div class="role">Founder &amp; Chief Executive Officer</div><p>Leads company strategy, operations, healthcare logistics and specimen collection services, government contracting and corporate partnerships. <em>[Final biography and credentials to be supplied and approved.]</em></p></div></div>
+   <div class="leader"><div class="imgph">Approved photo</div><div><h3>Jasmine S. Bates, MSN, APRN, CNM</h3><div class="role">Director of Clinical Services &amp; Education</div><p>Leads clinical services, clinical education and training, and maternal health and women's wellness programs, with a focus on quality, patient safety and community health. <em>[Final biography to be supplied and approved.]</em></p></div></div>
+  </div>
+ </div>
+</section>
+
+<!-- PAGE 3: SERVICES -->
+<section id="services">
+ <div class="wrap">
+  <div class="pagetag">Page 3 · Healthcare, Laboratory &amp; Logistics Services</div>
+  <h2>Healthcare, laboratory &amp; logistics services</h2>
+  <p class="lead">Each division gets its own clear section. Every service shows its status, so visitors always know what's available today.</p>
+  <div class="legend"><span><span class="badge b-ok">Available now</span></span><span><span class="badge b-pend">Pending certification</span></span><span><span class="badge b-tbc">Status to confirm</span></span></div>
+  <div class="grid">
+   <div class="card"><span class="badge b-tbc">Status to confirm</span><h3>Mobile &amp; On-Site Phlebotomy</h3><ul><li>Adult, geriatric, pediatric and infant collections, as authorized</li><li>Venipuncture and capillary collections</li><li>Prenatal and specialty lab kit collections</li><li>Residential and on-site visits</li></ul></div>
+   <div class="card"><span class="badge b-tbc">Status to confirm</span><h3>DOT &amp; Non-DOT Drug Testing Collections</h3><ul><li>Pre-employment, random, post-accident and reasonable suspicion</li><li>Return-to-duty and follow-up</li><li>Urine, hair and oral fluid (non-DOT)</li><li>Chain-of-custody; employer partnerships</li></ul></div>
+   <div class="card"><span class="badge b-tbc">Status to confirm</span><h3>DNA &amp; Specialty Specimen Collection</h3><ul><li>Legal and non-legal DNA; paternity and relationship</li><li>Buccal swab and prenatal gender kit collections</li><li>Testing performed by partner laboratories</li></ul></div>
+   <div class="card"><span class="badge b-tbc">Status to confirm</span><h3>Medical Courier &amp; Healthcare Logistics</h3><ul><li>Routine and STAT courier; scheduled routes</li><li>Specimen and confidential document transport</li><li>Temperature-sensitive transport when equipped</li></ul></div>
+   <div class="card"><span class="badge b-tbc">Status to confirm</span><h3>Paramedical Examinations</h3><ul><li>Life insurance exam support</li><li>Blood and urine collections; vital signs</li><li>EKG when qualified and equipped</li></ul></div>
+   <div class="card"><span class="badge b-pend">Pending certification</span><h3>Clinical Lab &amp; Point-of-Care Testing</h3><ul><li>CLIA-waived testing, upon certification and approval</li><li>Preventive and corporate wellness screenings</li><li>Community screening initiatives</li></ul></div>
+   <div class="card"><span class="badge b-tbc">Status to confirm</span><h3>Telehealth &amp; Healthcare Support</h3><ul><li>Telehealth support and care coordination</li><li>Patient navigation</li><li>Healthcare administrative support</li></ul></div>
+   <div class="card"><span class="badge b-tbc">Status to confirm</span><h3>Notary Public Services</h3><ul><li>North Carolina Notary Public</li><li>Appointment-based document notarization</li></ul></div>
+  </div>
+ </div>
+</section>
+
+<!-- PAGE 4: EDUCATION & WELLNESS -->
+<section class="alt" id="education">
+ <div class="wrap">
+  <div class="pagetag">Page 4 · Clinical Education, Maternal Health &amp; Holistic Wellness</div>
+  <h2>Education, maternal health &amp; holistic wellness</h2>
+  <div class="grid">
+   <div class="card"><h3>Maternal Health &amp; Women's Wellness</h3><ul><li>Childbirth, prenatal and postpartum education</li><li>Breastfeeding and newborn care education</li><li>Doula services</li><li>Maternal mental health coaching</li></ul></div>
+   <div class="card"><h3>Clinical Education &amp; Training</h3><ul><li>BLS, CPR and first aid education, subject to instructor qualifications</li><li>Patient, caregiver and workforce education</li><li>Virtual and in-person programs</li></ul></div>
+   <div class="card"><h3>Holistic Wellness &amp; Coaching</h3><ul><li>Certified life coaching</li><li>Diabetes prevention coaching</li><li>Stress management and lifestyle education</li></ul></div>
+  </div>
+  <div class="callout"><h3>Upcoming classes and programs</h3><a class="btn" href="#contact">Register Your Interest</a></div>
+ </div>
+</section>
+
+<!-- PAGE 5: CREDENTIALS -->
+<section id="credentials">
+ <div class="wrap">
+  <div class="pagetag">Page 5 · Certifications, Credentials &amp; Compliance</div>
+  <h2>Certifications, credentials &amp; compliance</h2>
+  <p class="lead">An expandable list. Only verified credentials are shown as active, pending ones are clearly labelled, and no sensitive ID numbers or documents are ever displayed.</p>
+  <div class="grid">
+   <div class="card"><span class="badge b-tbc">Status to confirm</span><h3>Business &amp; Professional</h3><ul><li>Business registration</li><li>Professional licenses</li><li>Notary Public commission</li><li>Professional liability insurance</li></ul></div>
+   <div class="card"><span class="badge b-tbc">Status to confirm</span><h3>Clinical &amp; Collection</h3><ul><li>Phlebotomy certifications</li><li>DOT / non-DOT collection training</li><li>HIPAA and bloodborne pathogen training</li><li>CLIA certification</li></ul></div>
+   <div class="card"><span class="badge b-pend">Enrollment pending</span><h3>Payers &amp; Contracting</h3><ul><li>Medicaid enrollment and credentialing</li><li>Insurance participation</li><li>Small business and government contracting certifications</li></ul></div>
+  </div>
+ </div>
+</section>
+
+<!-- PAGE 6: PARTNERSHIPS -->
+<section class="alt" id="partners">
+ <div class="wrap">
+  <div class="pagetag">Page 6 · Government Contracting, Corporate Services &amp; B2B</div>
+  <div class="two">
+   <div>
+    <h2>Partner with MHL</h2>
+    <p class="lead">Specimen collection, drug-testing collections, medical courier and workforce wellness services for organizations that need a dependable, compliant partner.</p>
+    <div class="pay"><span>Government agencies</span><span>Hospitals &amp; health systems</span><span>Clinical laboratories</span><span>Medical practices</span><span>Home health</span><span>Senior living</span><span>Insurance organizations</span><span>Employers</span><span>Occupational health</span><span>Courier &amp; logistics</span><span>Schools</span><span>Nonprofits</span></div>
+   </div>
+   <div class="formbox">
+    <h3>For procurement teams</h3>
+    <p style="color:var(--gray);font-size:.93rem">Download our capability statement, or send an RFP, vendor or contract inquiry.</p>
+    <div class="row"><a class="opt" href="#partners">⬇ Capability Statement (PDF)</a><a class="opt" href="#partners">Submit an RFP / Contract Inquiry</a><a class="opt" href="#partners">Vendor Partnership Inquiry</a></div>
+    <div class="note">In the final site, these open Google Forms that email your team and the PDF downloads from your Google Drive.</div>
+   </div>
+  </div>
+ </div>
+</section>
+
+<!-- PAGE 7: EVENTS -->
+<section id="events">
+ <div class="wrap">
+  <div class="pagetag">Page 7 · Health Fairs, Community Events &amp; Corporate Wellness</div>
+  <h2>Health fairs &amp; corporate wellness</h2>
+  <div class="grid">
+   <div class="card"><h3>Community Health Fairs</h3><p>Preventive health education and outreach for your community or congregation.</p></div>
+   <div class="card"><h3>Corporate Wellness Events</h3><p>Employee wellness days, screenings (as approved) and educational workshops.</p></div>
+   <div class="card"><h3>Upcoming Events</h3><p>A Google Calendar of public events, updated by your team.</p></div>
+  </div>
+  <div class="callout"><h3>Planning an event? Let's talk.</h3><a class="btn" href="#contact">Event Inquiry</a></div>
+ </div>
+</section>
+
+<!-- PAGE 8: CONTACT, APPOINTMENTS, PAYMENT -->
+<section class="alt" id="contact">
+ <div class="wrap">
+  <div class="pagetag">Page 8 · Appointments, Business Inquiries &amp; Contact</div>
+  <div class="two">
+   <div>
+    <h2>Request an appointment</h2>
+    <div class="formbox">
+     <div class="row" style="margin-top:0"><a class="opt" href="#contact">Book an Appointment</a><a class="opt" href="#contact">General Inquiry</a><a class="opt" href="#contact">Request a Quote</a><a class="opt" href="#contact">Class Registration</a><a class="opt" href="#contact">Join Our Mailing List</a></div>
+     <div class="note">Please do not include medical history, Social Security numbers or payment card details in any form. We'll contact you to complete anything sensitive securely.</div>
+    </div>
+    <p style="margin-top:20px"><b>Call:</b> (XXX) XXX-XXXX &nbsp;·&nbsp; <b>Email:</b> info@[your-domain] <br><b>Service area:</b> Charlotte and approved areas across North Carolina<br><b>Hours:</b> [to be supplied]</p>
+   </div>
+   <div>
+    <h2>Payment &amp; insurance</h2>
+    <div class="pay"><span>Cash</span><span>Credit &amp; debit cards</span><span>Apple Pay &amp; Google Pay</span><span>HSA / FSA (when eligible)</span><span>Corporate invoicing</span><span>ACH (approved)</span><span>Self-pay</span></div>
+    <a class="btn" href="#contact">Make a Payment</a>
+    <div class="note">Insurance participation is expanding. Please contact our office to confirm available coverage and payment options.</div>
+    <p style="font-size:.85rem;color:var(--gray);margin-top:14px">"Make a Payment" links to a secure Stripe payment page that your leadership creates and controls. The website never handles card details.</p>
+   </div>
+  </div>
+ </div>
+</section>
+
+<footer>
+ <div class="wrap">
+  <div class="cols">
+   <div><h4>Melanated Health Logistics LLC</h4><p>Healthcare, clinical education, wellness, specimen collection and medical logistics. Charlotte, North Carolina.</p></div>
+   <div><h4>Explore</h4><ul><li><a href="#services">Services</a></li><li><a href="#education">Education</a></li><li><a href="#credentials">Credentials</a></li><li><a href="#partners">Partnerships</a></li></ul></div>
+   <div><h4>Contact</h4><ul><li><a href="#contact">Appointments</a></li><li><a href="#contact">Make a Payment</a></li><li><a href="#partners">Capability Statement</a></li></ul></div>
+  </div>
+  <div class="fine">Draft concept by Liam Curran, prepared from the public Upwork job brief. Not affiliated with or published by Melanated Health Logistics LLC. Content placeholders only. Will be removed on request.</div>
+ </div>
+</footer>
+</body>
+</html>

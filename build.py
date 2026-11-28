@@ -22,6 +22,12 @@ if OUT.exists():
 (OUT / "files").mkdir()
 shutil.copy(P / "sites" / "_fonts" / "plus-jakarta-sans-latin-wght-normal.woff2", OUT / "jakarta.woff2")
 
+# Unlisted client drafts for proposals (GET-CLIENTS/proposals/drafts/<name>/) -> /drafts/<name>/.
+# Not linked from the hub or the sitemap; each draft page carries its own noindex tag. Delete a folder to unpublish.
+DRAFTS = P.parent / "GET-CLIENTS" / "proposals" / "drafts"
+if DRAFTS.exists():
+    shutil.copytree(DRAFTS, OUT / "drafts")
+
 
 def cover(src, name, w=800):
     im = Image.open(src).convert("RGB")
